@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic Tac Toe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tic.css">
+</head>
+<body>
+
+  <header class="top-bar">
+    <div class="logo">
+      <span class="logo-icon">X|O</span>
+      <h1>TIC TAC TOE</h1>
+    </div>
+    <nav class="nav-links">
+      <a href="#" class="nav-link active" data-target="home-section">Home</a>
+      <a href="#" class="nav-link" data-target="rules-section">Rules</a>
+      <a href="#" class="nav-link" data-target="highscores-section">High Scores</a>
+      <a href="#" class="nav-link" data-target="about-section">About</a>
+    </nav>
+  </header>
+
+  <main class="page-wrapper">
+
+    <section id="home-section" class="page-section">
+      <div class="game-wrapper">
+
+        <section class="board-panel">
+          <div id="board" class="board"></div>
+          <p id="status" class="status-text"></p>
+        </section>
+
+        <aside class="sidebar">
+          <div class="panel game-options">
+            <h2>GAME OPTIONS</h2>
+            <button id="resetBtn" class="btn btn-blue">RESET GAME</button>
+            <button id="newGameBtn" class="btn btn-green">NEW GAME</button>
+          </div>
+          
+
+          <div class="panel scoreboard">
+            <h2>SCOREBOARD</h2>
+            <p>PLAYER 1 (<span class="x-text">X</span>): <span id="scoreX">0</span></p>
+            <p>PLAYER 2 (<span class="o-text">O</span>): <span id="scoreO">0</span></p>
+            <p>DRAWS: <span id="draws">0</span></p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    
+    <section id="rules-section" class="page-section hidden">
+      <div class="panel content-panel">
+        <h2>RULES</h2>
+        <ul class="rules-list">
+          <li>The game is played on a 3x3 grid.</li>
+          <li>Player 1 is X, Player 2 is O. Players take turns clicking an empty cell.</li>
+          <li>First player to get 3 of their marks in a row (horizontally, vertically, or diagonally) wins.</li>
+          <li>If all 9 cells are filled and nobody has 3 in a row, the game is a draw.</li>
+          <li>Click "Reset Game" to play again with the same score, or "New Game" to clear the scoreboard too.</li>
+        </ul>
+      </div>
+    </section>
+
+    
+    <section id="highscores-section" class="page-section hidden">
+      <div class="panel content-panel">
+        <h2>HIGH SCORES</h2>
+        <p>PLAYER 1 (<span class="x-text">X</span>) WINS: <span id="hsX">0</span></p>
+        <p>PLAYER 2 (<span class="o-text">O</span>) WINS: <span id="hsO">0</span></p>
+        <p>DRAWS: <span id="hsDraws">0</span></p>
+        <button id="clearScoresBtn" class="btn btn-blue">CLEAR ALL SCORES</button>
+      </div>
+    </section>
+
+    
+    <section id="about-section" class="page-section hidden">
+      <div class="panel content-panel">
+        <h2>ABOUT</h2>
+        <p>This Tic Tac Toe game was built as part of a web development internship project.</p>
+        <p>Built with HTML, CSS, and JavaScript (ES6+). 
+        Scores are saved using localStorage.
+        design of yhe game was inspired by vintage style.</p>
+        <p>Developer: Kanakapriya</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="tic.js"></script>
+  
+</body>
+</html>
